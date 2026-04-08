@@ -1,0 +1,244 @@
+{
+    "results": [
+        {
+            "id": 9431,
+            "name": "mixed fruit",
+            "image": "mixed-fresh-fruit.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "piece",
+                "g",
+                "oz",
+                "cup",
+                "serving"
+            ]
+        },
+        {
+            "id": 1029016,
+            "name": "fruit juice",
+            "image": "apple-juice.jpg",
+            "aisle": "Beverages",
+            "possibleUnits": [
+                "g",
+                "drink box",
+                "oz",
+                "teaspoon",
+                "bottle NFS",
+                "fluid ounce",
+                "cup",
+                "serving",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 19310,
+            "name": "fruit pectin",
+            "image": "white-powder.jpg",
+            "aisle": "Baking",
+            "possibleUnits": [
+                "package",
+                "g",
+                "box",
+                "oz"
+            ]
+        },
+        {
+            "id": 8030,
+            "name": "froot loops cereal",
+            "image": "froot-loops.png",
+            "aisle": "Cereal",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "cup"
+            ]
+        },
+        {
+            "id": 10019106,
+            "name": "fruit slices",
+            "image": "fruit-slices.jpg",
+            "aisle": "Sweet Snacks",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 9099,
+            "name": "fruit cocktail",
+            "image": "fruit-cocktail.png",
+            "aisle": "Canned and Jarred",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "cup"
+            ]
+        },
+        {
+            "id": 98925,
+            "name": "candied fruit",
+            "image": "candied-fruit-cake-mix.jpg",
+            "aisle": "Produce;Baking",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 8034,
+            "name": "fruity pebbles cereal",
+            "image": "fruity-pebbles.png",
+            "aisle": "Cereal",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "cup"
+            ]
+        },
+        {
+            "id": 9148,
+            "name": "kiwi",
+            "image": "kiwi.png",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "piece",
+                "fruit",
+                "g",
+                "oz",
+                "NLEA serving",
+                "cup",
+                "serving"
+            ]
+        },
+        {
+            "id": 9060,
+            "name": "starfruit",
+            "image": "starfruit.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "small",
+                "large",
+                "piece",
+                "g",
+                "medium",
+                "oz",
+                "cup"
+            ]
+        },
+        {
+            "id": 99145,
+            "name": "neem fruit",
+            "image": "neem-fruits.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 99097,
+            "name": "bael fruit",
+            "image": "bael-fruit.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 93702,
+            "name": "yuzu",
+            "image": "yuzu.png",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "piece",
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 9144,
+            "name": "jackfruit",
+            "image": "jackfruit.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "cup"
+            ]
+        },
+        {
+            "id": 99168,
+            "name": "amla",
+            "image": "sliced-amla.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 4055,
+            "name": "palm oil",
+            "image": "vegetable-oil.jpg",
+            "aisle": "Ethnic Foods",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "teaspoon",
+                "cup",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 99291,
+            "name": "monk fruit extract",
+            "image": "sugar-substitute.jpg",
+            "aisle": "Health Foods",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "teaspoon",
+                "cup",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 1009094,
+            "name": "dried fruit",
+            "image": "dried-fruit-mixed.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "cup",
+                "serving"
+            ]
+        },
+        {
+            "id": 99127,
+            "name": "falsa",
+            "image": "falsa-fruits.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 98926,
+            "name": "grapefruit juice",
+            "image": "grapefruit-juice.jpg",
+            "aisle": "Beverages",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "cup",
+                "tablespoon"
+            ]
+        }
+    ],
+    "offset": 0,
+    "number": 20,
+    "totalResults": 44
+}

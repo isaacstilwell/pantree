@@ -1,0 +1,291 @@
+{
+    "results": [
+        {
+            "id": 10414003,
+            "name": "ale",
+            "image": "ale.png",
+            "aisle": "Alcoholic Beverages",
+            "possibleUnits": [
+                "can",
+                "gallon",
+                "can or bottle",
+                "g",
+                "bottle",
+                "oz",
+                "teaspoon",
+                "fluid ounce",
+                "cup",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 9037,
+            "name": "avocado",
+            "image": "avocado.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "avocado",
+                "piece",
+                "g",
+                "oz",
+                "cup",
+                "serving",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 11663,
+            "name": "agar",
+            "image": "white-powder.jpg",
+            "aisle": "Ethnic Foods;Health Foods",
+            "possibleUnits": [
+                "package",
+                "piece",
+                "g",
+                "sheet",
+                "oz",
+                "teaspoon",
+                "cup",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 10118369,
+            "name": "alum",
+            "image": "white-powder.jpg",
+            "aisle": "Spices and Seasonings",
+            "possibleUnits": [
+                "sachet",
+                "pinch",
+                "envelope",
+                "g",
+                "oz",
+                "packet",
+                "teaspoon",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 99168,
+            "name": "amla",
+            "image": "sliced-amla.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 9003,
+            "name": "apple",
+            "image": "apple.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "small",
+                "large",
+                "piece",
+                "slice",
+                "g",
+                "extra small",
+                "medium",
+                "oz",
+                "cup slice",
+                "NLEA serving",
+                "cup",
+                "serving"
+            ]
+        },
+        {
+            "id": 19912,
+            "name": "agave",
+            "image": "agave.png",
+            "aisle": "Ethnic Foods;Health Foods",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "teaspoon",
+                "cup",
+                "serving",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 93758,
+            "name": "aioli",
+            "image": "aioli.jpg",
+            "aisle": "Gourmet;Condiments",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "teaspoon",
+                "cup",
+                "serving",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 2002,
+            "name": "anise",
+            "image": "aniseed-or-anise.jpg",
+            "aisle": "Spices and Seasonings",
+            "possibleUnits": [
+                "piece",
+                "g",
+                "oz",
+                "teaspoon",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 93693,
+            "name": "ackee",
+            "image": "ackee.png",
+            "aisle": "Ethnic Foods",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 99311,
+            "name": "amaro",
+            "image": "hazelnut-liqueur.png",
+            "aisle": "Alcoholic Beverages",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 12061,
+            "name": "almonds",
+            "image": "almonds.jpg",
+            "aisle": "Nuts",
+            "possibleUnits": [
+                "handful",
+                "piece",
+                "g",
+                "almond",
+                "ounce",
+                "oz",
+                "teaspoon",
+                "cup",
+                "serving",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 1001033,
+            "name": "asiago cheese",
+            "image": "parmesan.jpg",
+            "aisle": "Cheese",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "teaspoon",
+                "cup",
+                "serving",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 99017,
+            "name": "ajwain",
+            "image": "ajwain.jpg",
+            "aisle": "Spices and Seasonings",
+            "possibleUnits": [
+                "g",
+                "oz"
+            ]
+        },
+        {
+            "id": 98964,
+            "name": "amchoor",
+            "image": "amchoor.jpg",
+            "aisle": "Spices and Seasonings",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "teaspoon",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 6996,
+            "name": "au jus",
+            "image": "gravy.jpg",
+            "aisle": "Canned and Jarred",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "cup"
+            ]
+        },
+        {
+            "id": 99304,
+            "name": "aperol",
+            "image": "temporary-orange-liqueur.jpg",
+            "aisle": "Alcoholic Beverages",
+            "possibleUnits": [
+                "g",
+                "oz",
+                "serving",
+                "shot"
+            ]
+        },
+        {
+            "id": 1062009,
+            "name": "aleppo pepper",
+            "image": "red-pepper-flakes.jpg",
+            "aisle": "Spices and Seasonings",
+            "possibleUnits": [
+                "pinch",
+                "piece",
+                "g",
+                "oz",
+                "teaspoon",
+                "serving",
+                "tablespoon"
+            ]
+        },
+        {
+            "id": 11959,
+            "name": "arugula",
+            "image": "arugula-or-rocket-salad.jpg",
+            "aisle": "Produce",
+            "possibleUnits": [
+                "handful",
+                "piece",
+                "leave",
+                "g",
+                "bag",
+                "sprig",
+                "bunch",
+                "oz",
+                "cup",
+                "serving"
+            ]
+        },
+        {
+            "id": 15001,
+            "name": "boquerones",
+            "image": "anchovies.jpg",
+            "aisle": "Canned and Jarred;Seafood",
+            "possibleUnits": [
+                "can",
+                "piece",
+                "filet",
+                "g",
+                "tin",
+                "ounce",
+                "fillet",
+                "oz",
+                "teaspoon",
+                "serving"
+            ]
+        }
+    ],
+    "offset": 0,
+    "number": 20,
+    "totalResults": 221
+}
